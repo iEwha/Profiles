@@ -1,6 +1,6 @@
 # NAME: Proxy
-# TOTAL: 1400
-# DOMAIN: 58
+# TOTAL: 1405
+# DOMAIN: 63
 # DOMAIN-KEYWORD: 4
 # DOMAIN-SUFFIX: 1258
 # IP-CIDR: 72
@@ -45,6 +45,10 @@ DOMAIN,lab.skk.moe
 DOMAIN,login.alibaba.com
 DOMAIN,lookup-api.apple.com
 DOMAIN,merchant-rating.alibaba.com
+DOMAIN,mhg0jr-launches.appsflyersdk.com
+DOMAIN,mhg0jr-skadsdkless.appsflyersdk.com
+DOMAIN,mhg0jr.launches.appsflyersdk.com
+DOMAIN,mhg0jr.skadsdkless.appsflyersdk.com
 DOMAIN,new.c.mi.com
 DOMAIN,news-assets.apple.com
 DOMAIN,news-client-search.apple.com
@@ -52,6 +56,7 @@ DOMAIN,news-client.apple.com
 DOMAIN,news-edge.apple.com
 DOMAIN,news-events.apple.com
 DOMAIN,nytimes.map.fastly.net
+DOMAIN,o825645.ingest.us.sentry.io
 DOMAIN,ocsp.int-x3.letsencrypt.org
 DOMAIN,payments-jp.amazon.com
 DOMAIN,radio.itunes.apple.com
